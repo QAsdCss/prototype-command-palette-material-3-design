@@ -1,0 +1,6 @@
+{
+  "name": "M3 Expressive Command Palette",
+  "description": "Интерактивный прототип командной палитры в обновлённом стиле Material 3 Expressive с моноширинной типографикой.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
